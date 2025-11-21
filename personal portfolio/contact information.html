@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Contact Information</title>
+		<style>
+			:root{--bg:#ffffff;--card:#ffffff;--muted:#6b6280;--accent:#6f42c1}
+			body{font-family:Segoe UI, Roboto, Helvetica, Arial, sans-serif;margin:0;background:var(--bg);color:#111}
+			.container{max-width:760px;margin:36px auto;padding:20px}
+			header{display:flex;align-items:center;justify-content:space-between}
+			header h1{margin:0;font-size:1.4rem}
+			nav a{color:var(--accent);text-decoration:none;margin-left:12px}
+			section{background:var(--card);padding:18px;border-radius:8px;box-shadow:0 6px 18px rgba(16,24,40,.06);margin-top:18px}
+			ul{margin:0;padding-left:1.2rem}
+			li{margin:8px 0}
+			.muted{color:var(--muted)}
+			.label{font-weight:600}
+			.value{margin-left:6px}
+			footer{margin-top:18px;color:var(--muted);text-align:center}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<header>
+				<h1>Contact Information</h1>
+				<nav aria-label="Main navigation">
+					<a href="index.html">Home</a>
+					<a href="contact.html">Contact</a>
+				</nav>
+			</header>
+
+			<section aria-labelledby="contact-list">
+				<h2 id="contact-list">How to reach me</h2>
+				<p class="muted">Below are the main contact channels. Edit any placeholder values as needed.</p>
+
+						<ul aria-label="Contact methods">
+							<li><span class="label">Mobile:</span><span class="value">+254 580 367124</span></li>
+							<li><span class="label">Landline:</span><span class="value">+254 20 2226032</span></li>
+							<li><span class="label">Email:</span><span class="value"><a href="mailto:wanguiivyettek@gmail.com">wanguiivyettek@gmail.com</a></span></li>
+							<li><span class="label">LinkedIn:</span><span class="value"><a href="https://www.linkedin.com/in/kuriawanguii" target="_blank" rel="noopener">linkedin.com/in/kuriawanguii</a></span></li>
+						</ul>
+			</section>
+
+			<footer></footer>
+		</div>
+	</body>
+</html>
+

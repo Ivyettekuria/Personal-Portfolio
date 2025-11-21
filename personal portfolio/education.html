@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Education</title>
+		<style>
+			:root{--bg:#ffffff;--card:#ffffff;--muted:#6b6280;--accent:#6f42c1}
+			body{font-family:Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;background:var(--bg);color:#111}
+			.container{max-width:880px;margin:40px auto;padding:20px}
+			header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+			header h1{margin:0;font-size:1.6rem}
+			nav a{color:var(--accent);text-decoration:none;margin-left:12px}
+			.cards{display:grid;grid-template-columns:1fr;gap:18px;margin-top:20px}
+			@media(min-width:700px){.cards{grid-template-columns:1fr 1fr}}
+			.card{background:var(--card);padding:18px;border-radius:8px;box-shadow:0 6px 18px rgba(16,24,40,.06)}
+			.card h2{margin:0 0 8px 0;font-size:1.1rem}
+			.muted{color:var(--muted);font-size:.95rem}
+			footer{margin-top:28px;color:var(--muted);font-size:.9rem;text-align:center}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<header>
+				<h1>Education</h1>
+				<nav aria-label="Main navigation">
+					<a href="index.html">Home</a>
+					<a href="childhood.html">Childhood</a>
+				</nav>
+			</header>
+
+			<p class="muted">Below is a short summary of my schooling.</p>
+
+					<section class="cards" aria-label="Schools attended">
+						<article class="card" id="primary-school">
+							<h2>Primary School — Valence School</h2>
+							<p class="muted">Attended Valence School for 8 years (primary/elementary).</p>
+						</article>
+
+						<article class="card" id="high-school">
+							<h2>High School — St. Mary's Girls - Runda</h2>
+							<p class="muted">Attended St. Mary's Girls - Runda for 4 years (secondary/high school). </p>
+						</article>
+					</section>
+
+			<footer></footer>
+		</div>
+	</body>
+</html>
+
